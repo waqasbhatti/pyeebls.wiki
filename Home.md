@@ -32,4 +32,4 @@ $ pip wheel -w /io .
 $ auditwheel repair -w /io /io/pyeebls-0.1.6-cp37-cp37m-linux_x86_64.whl
 ```
 
-Check if it works by making a new virtualenv and installing the pyeebls wheel directly from the wheel using pip. Another good test is to docker pull an Alpine Linux container and mount the wheelhouse directory there, and then do a pip install from the wheel there. If everything works as expected, it should install correctly with no compiling needed and import fine.
+Check if it works by making a new virtualenv and installing the pyeebls wheel directly from the wheel using pip. Another good test is to docker pull python3.7-slim and mount the wheelhouse directory there, and then do a pip install from the wheel there. If everything works as expected, it should install correctly with no compiling needed and import fine.
